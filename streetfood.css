@@ -1,0 +1,225 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', 'Roboto', Arial, sans-serif;
+    background: #f6f6f6;
+    color: #222;
+}
+.navbar {
+    background: transparent;
+    padding: 2em 0 0.5em 0;
+    text-align: center;
+}
+.navbar-ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+}
+.navbar-ul-items a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+    font-size: 1.1em;
+}
+.hero {
+    background: linear-gradient(180deg, #c6e7b0 0 60%, #f6f6f6 60% 100%);
+    position: relative;
+    padding-bottom: 3em;
+}
+.logo-star {
+    font-size: 2.5em;
+    color: #222;
+    text-align: center;
+    margin-top: 1em;
+}
+.logo-title {
+    text-align: center;
+    font-size: 2em;
+    font-weight: 700;
+    margin: 0.2em 0 1em 0;
+}
+.hero-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    margin-bottom: 1em;
+}
+.circle-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.circle-img.main {
+    width: 100px;
+    height: 100px;
+}
+.hero-text {
+    text-align: left;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 2em 0;
+}
+.hero-text h2 {
+    font-size: 2em;
+    font-weight: 700;
+    margin: 0;
+}
+.hero-text h3 {
+    font-size: 1.3em;
+    font-weight: 500;
+    margin: 0.5em 0;
+}
+.hero-text .green { color: #6bbf59; }
+.hero-text .yellow { color: #ffc94c; }
+.order-btn {
+    background: #6bbf59;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 0.8em 2em;
+    font-size: 1.1em;
+    font-weight: 700;
+    margin-top: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.order-btn:hover { background: #4fa43b; }
+.eat-together {
+    display: flex;
+    align-items: center;
+    background: #f6f6f6;
+    padding: 3em 0;
+    gap: 2em;
+    justify-content: center;
+}
+.eat-img img {
+    width: 220px;
+    border-radius: 20px;
+}
+.eat-text h2 {
+    font-size: 2em;
+    font-weight: 700;
+    margin: 0;
+}
+.eat-text .yellow { color: #ffc94c; }
+.menu {
+    background: #eaf7e2;
+    padding: 3em 0;
+    text-align: center;
+}
+.menu h2 {
+    font-size: 2em;
+    font-weight: 700;
+    margin-bottom: 2em;
+}
+.menu .green { color: #6bbf59; }
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2em;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.menu-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 1em;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    text-align: center;
+}
+.menu-card img {
+    width: 80px;
+    border-radius: 50%;
+    margin-bottom: 1em;
+}
+.hot-deals {
+    background: #c6e7b0;
+    padding: 3em 0;
+    text-align: center;
+}
+.hot-deals h2 {
+    font-size: 2em;
+    font-weight: 700;
+    margin-bottom: 1em;
+}
+.hot-deals .green { color: #6bbf59; }
+.deals-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.deal-img {
+    width: 120px;
+    border-radius: 20px;
+}
+.deal-text h3 {
+    color: #6bbf59;
+    font-size: 1.5em;
+    font-weight: 700;
+    margin: 0;
+}
+.contact {
+    background: #fff6dc;
+    padding: 3em 0;
+    text-align: center;
+}
+.contact h2 {
+    font-size: 2em;
+    font-weight: 700;
+    margin-bottom: 1em;
+}
+.contact .green { color: #6bbf59; }
+.contact form {
+    margin-top: 2em;
+}
+.contact input[type="email"] {
+    padding: 1em;
+    border-radius: 30px;
+    border: none;
+    width: 300px;
+    font-size: 1em;
+    margin-bottom: 1em;
+}
+.send-btn {
+    background: #6bbf59;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 0.8em 2em;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.send-btn:hover { background: #4fa43b; }
+footer {
+    background: #eaf7e2;
+    padding: 2em 0;
+}
+.footer-grid {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 1em;
+}
+.footer-grid div {
+    flex: 1;
+    margin: 0 1em;
+    background: #c6e7b0;
+    background-color:#c6e7b0 ;
+}
+.about-us{
+    padding: 1em;
+    background: #c6e7b0;
+}
